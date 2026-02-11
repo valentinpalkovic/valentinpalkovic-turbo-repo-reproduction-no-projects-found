@@ -4,6 +4,8 @@
   "scripts": {
     "build": "turbo run build",
     "dev": "turbo run dev",
+    "storybook": "storybook dev -p 6006 --config-dir packages/ui/.storybook",
+    "build-storybook": "storybook build --config-dir packages/ui/.storybook",
     "lint": "turbo run lint",
     "format": "prettier --write \"**/*.{ts,tsx,md}\"",
     "check-types": "turbo run check-types"
@@ -11,7 +13,8 @@
   "devDependencies": {
     "prettier": "^3.7.4",
     "turbo": "^2.8.5",
-    "typescript": "5.9.2"
+    "typescript": "5.9.2",
+    "storybook": "0.0.0-pr-33814-sha-ada93bc3"
   },
   "packageManager": "pnpm@9.0.0",
   "engines": {
